@@ -1,0 +1,180 @@
+:root {
+  --dark: #15171c;
+  --lime: #c6f432;
+  --lime-soft: #f1fbd0;
+  --purple: #7c3aed;
+  --text: #15171c;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --bg: #f1f2f4;
+  --card: #ffffff;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #eaf7d6 0%, #f1ecfc 100%);
+  min-height: 100vh;
+  color: var(--text);
+  margin: 0;
+  padding: 1rem;
+}
+/* Header */
+header {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--dark);
+  color: #fff;
+  padding: 1.2rem 1.4rem;
+  border-radius: 16px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  flex-basis: 100%;
+  color: #fff;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.2rem 0 0;
+}
+
+header .note {
+  color: #9ca3af;
+}
+
+/* Layout (unchanged) */
+main {
+  display: grid;
+  gap: 1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 1.1rem 1.4rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.card h3 {
+  margin: 1rem 0 0.3rem;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+/* Forms */
+form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+input, select, button {
+  font-size: 1rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-family: inherit;
+  background: #fff;
+  color: var(--text);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--lime);
+  box-shadow: 0 0 0 3px rgba(198, 244, 50, 0.4);
+}
+
+/* Main buttons: lime */
+button {
+  background: var(--lime);
+  color: var(--text);
+  border: none;
+  cursor: pointer;
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+/* Log out: dark, same as the sidebar in the screenshot */
+#logout-btn {
+  background: #2a2d35;
+  color: #fff;
+  margin-top: 0;
+  padding: 0.4rem 0.9rem;
+}
+
+#logout-btn:hover {
+  background: #3a3e48;
+}
+
+/* Links: purple */
+a {
+  color: var(--purple);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Targets: lime tiles */
+#targets ul {
+  padding-left: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+#targets li {
+  color: var(--text);
+  margin-bottom: 0.2rem;
+}
+
+#welcome {
+  color: var(--text);
+}
+
+/* Meals and progress */
+#meals h3 {
+  color: var(--purple);
+}
+
+#summary-text p {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+}
+
+canvas {
+  max-width: 100%;
+  margin-top: 1rem;
+}

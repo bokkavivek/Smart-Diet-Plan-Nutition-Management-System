@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+diet.db
+diet_old.db
+.env

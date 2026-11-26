@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+email-validator
+pyjwt
+bcrypt
+python-multipart
+psycopg2-binary
