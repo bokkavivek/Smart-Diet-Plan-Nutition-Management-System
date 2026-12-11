@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000";
+const API_BASE = "https://smart-diet-plan-nutition-management.onrender.com";
 
 let token = localStorage.getItem("token");
 let macroChart = null;
