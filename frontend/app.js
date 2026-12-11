@@ -1,4 +1,4 @@
-const API_BASE = "https://smart-diet-plan-nutition-management.onrender.com";
+const API = "https://smart-diet-plan-nutition-management.onrender.com";
 
 let token = localStorage.getItem("token");
 let macroChart = null;
