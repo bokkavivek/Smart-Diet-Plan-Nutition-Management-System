@@ -16,7 +16,7 @@ app = FastAPI(title="Smart Diet Plan API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # tighten this before deployment
+    allow_origins=["https://smart-diet-frontend-bokkavivek.vercel.app"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -134,3 +134,7 @@ def logs_for_day(
             "calories": round(food.calories * log.servings, 1),
         })
     return meals
+
+    # Serve the frontend files. This must stay LAST, after all the API routes.
+frontend_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "frontend")
+app.mount("/", StaticFiles(directory=frontend_dir, html=True), name="frontend")
